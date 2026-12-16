@@ -9,9 +9,9 @@ Configura hogar y horarios en Perfil, selecciona jornada y guardias en Carrera y
 ## Reproducción
 Ejecuta `node test.cjs` con Node 24 desde la raíz. El archivo HTML contiene el código y el registro de fuentes. Para actualizar precios revisa db y defaults, para tarifas revisa pay, rates y fest. Actualiza las pruebas si cambian las referencias. La rama main publica automáticamente el HTML de la raíz.
 
-## Límites de la versión 0.2
+## Límites de la versión 0.3
 Corte documental del 16 de diciembre de 2026. La proyección de 2028 mantiene referencias anteriores. Consulta Fuentes y los desplegables de cada sección. No hay actualización automática. Las consultas externas son opcionales y dependen de la red.
 
-El escenario inicial usa un piso de 50 m², una persona y cero guardias. Los alquileres provienen de anuncios y la cesta de 15 productos es parcial. Los saldos excluyen costes sin cotizar. El umbral es el ingreso mensual madrileño menos los demás gastos y menos el saldo mexicano convertido a euros. El neto de general mexicano descuenta solo ISR de la referencia inicial. El MIR aproxima el efecto fiscal con la proporción neta sin guardias. No se valida una nómina ni la elegibilidad migratoria.
+El escenario inicial usa dos ingresos netos iguales, cero guardias y una vivienda compartida de dos dormitorios. Bosques del Prado Norte usa 88 m² y 13 000 MXN, Castellana 298 usa 70 m² y 1 450 EUR. Son ofertas individuales. En Economía se puede fijar el neto mensual de la pareja. El tiempo de trabajo corresponde a una sola persona. Los alquileres provienen de anuncios y la cesta de 15 productos es parcial. Los saldos excluyen costes sin cotizar. El umbral es el ingreso mensual madrileño menos los demás gastos y menos el saldo mexicano convertido a euros. El neto de general mexicano descuenta solo ISR de la referencia inicial. El MIR aproxima el efecto fiscal con la proporción neta sin guardias. No se valida una nómina ni la elegibilidad migratoria.
 
 Los turnos y el tiempo libre se simulan en intervalos de 15 minutos. Los trayectos son promedios de ámbitos distintos. Las normales climáticas proceden de periodos diferentes. El calendario histórico conserva supuestos personales y no reconstruye todos los indicadores observados. La comparación docente cubre tres hospitales. No hay clasificación de calidad hospitalaria.
